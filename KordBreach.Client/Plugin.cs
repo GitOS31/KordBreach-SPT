@@ -6,7 +6,7 @@ using SPTushonka.Reflection.Patching;
 
 namespace KordBreach.Client;
 
-[BepInPlugin("com.kordbreach.spt.client", "Kord Breach Seasonal Client", "1.0.0")]
+[BepInPlugin("com.kordbreach.spt.client", "Kord Breach Seasonal Client", "1.0.1")]
 public sealed class Plugin : BasePlugin
 {
     internal static ManualLogSource LogSource { get; private set; }
