@@ -1,0 +1,13 @@
+{
+  "enableSeasonalMode": true,
+  "enableSeasonalQuests": true,
+  "enableSeasonalSpawns": true,
+  "enableServerPerkEffects": true,
+  "enforcePerkPointBalance": true,
+  "extraModifierPoints": 0,
+  "streetTaxMinRoubles": 150000,
+  "streetTaxMaxRoubles": 350000,
+  "armorShortageRemoveClass4PlusFromTraders": false,
+  "unlockSeasonalRewardsAcrossModes": true,
+  "verboseLogging": true
+}
